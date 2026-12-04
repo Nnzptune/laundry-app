@@ -27,9 +27,17 @@ class BranchSeeder extends Seeder
                 'address' => 'Jl. Contoh No. 2, Samarinda',
                 'timezone' => 'Asia/Makassar',
             ],
-            ];
-            foreach ($branches as $branch) {
-                Branch::updateOrCreate(['code' => $branch['code']], $branch);
+            [
+                'code' => 'BDJ',
+                'name' => 'Cabang Banjarmasin',
+                'phone' => '0511-333333',
+                'address' => 'Jl. Contoh No. 3, Banjarmasin',
+                'timezone' => 'Asia/Makassar',
+            ],
+        ];
+
+        foreach ($branches as $branch) {
+            Branch::updateOrCreate(['code' => $branch['code']], $branch);
+        }
     }
-}
 }
